@@ -1,0 +1,7 @@
+{
+  "name": "NituMed Diagnostics",
+  "description": "NituMed Diagnostics provides world-class medical and laboratory diagnostic solutions with precision in every procedure.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
